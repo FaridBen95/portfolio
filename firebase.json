@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "public": "public",
+    "cleanUrls": true,
+    "headers": [
+      { "source": "**/*.@(css|js)", "headers": [{ "key": "Cache-Control", "value": "max-age=3600" }] }
+    ]
+  }
+}
